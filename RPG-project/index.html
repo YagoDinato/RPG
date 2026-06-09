@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventário Arcano de Valdrik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mochila Infinita de JavaScript</h1>
+        <div id="painelJanela">Dimensões do Baú: <span id="dimensoesTela">Calculando...</span></div>
+    </header>
+
+    <main>
+        <section class="secao-forja">
+            <h2>Forjar Novo Item</h2>
+            <form id="formAdicionar">
+                <input type="text" id="inputNome" placeholder="Nome do Item" required>
+                <input type="number" id="inputPreco" placeholder="Preço em Ouro" required>
+                <input type="text" id="inputCategoria" placeholder="Categoria (ex: Poções)" required>
+                <input type="number" id="inputQuantidade" placeholder="Quantidade" required>
+                <input type="text" id="inputImagem" placeholder="Imagem (ex: 6.jpg)" required>
+                <button type="submit">Guardar na Mochila</button>
+            </form>
+        </section>
+
+        <section class="secao-controles">
+            <button id="btnPechincha">Pechincha Arcana (-10%)</button>
+            <button id="btnFiltroPocoes">Visão Alquímica (Poções)</button>
+            <button id="btnMostrarTodos">Remover Filtros</button>
+            <button id="btnContarOuro">Contar Ouro</button>
+        </section>
+
+        <div id="mensagemErro" class="oculto"></div>
+        <div id="painelOuro" class="oculto">
+            Patrimônio Total: <span id="valorTotalOuro">0</span> peças de ouro.
+        </div>
+
+        <section id="mochilaContainer" class="mochila-grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
